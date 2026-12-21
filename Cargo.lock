@@ -698,7 +698,7 @@ dependencies = [
 [[package]]
 name = "exchange-rs"
 version = "0.1.0"
-source = "git+https://github.com/neeml/exchange-rs?branch=main#f3b5cd9d4c12decc2be8490922fab2824c5f9a9d"
+source = "git+https://github.com/neeml/exchange-rs?branch=main#a5463fc09f79e8c99e7476841ebdfdcf0bb7040b"
 dependencies = [
  "anyhow",
  "file-format",
